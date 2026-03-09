@@ -1,0 +1,23 @@
+[package]
+name = "antcore-macros"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+proc-macro = true
+
+[features]
+default = []
+convex = []
+into_bytes = []
+log = []
+otel = []
+
+[dependencies]
+proc-macro-crate = { version = "3.4" }
+proc-macro2 = { version = "1", features = ["span-locations"] }
+quote = "1"
+syn = { version = "2", features = ["full", "extra-traits", "visit-mut"] }
+
+[lints]
+workspace = true
